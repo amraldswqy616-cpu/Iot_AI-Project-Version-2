@@ -1,0 +1,152 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f5f6f8;
+  display: block;
+  padding: 0;
+  margin: 0;
+  color: #111;
+}
+
+.dashboard-container {
+  width: 100%;
+  max-width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+  border: 2px solid #7f7f7f;
+  padding: 24px 32px 45px;
+}
+
+.main-title {
+  text-align: center;
+  font-size: 40px;
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+
+/* شريط التبويب العلوي: IoT Data | IoT Control */
+.tabs-bar {
+  display: flex;
+  width: 100%;
+  margin-bottom: 36px;
+}
+
+.tab-btn {
+  flex: 1;
+  border: none;
+  padding: 14px 16px;
+  font-size: 22px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.1s ease;
+}
+
+.tab-btn:hover {
+  opacity: 0.9;
+}
+
+.tab-data {
+  background-color: #fff2cc; /* أصفر فاتح كما في الرسم */
+  color: #111;
+}
+
+.tab-control {
+  background-color: #c5e0b4; /* أخضر فاتح كما في الرسم */
+  color: #111;
+}
+
+.tab-btn.active {
+  outline: 3px solid #333;
+  outline-offset: -3px;
+}
+
+/* أزرار التحكم: Red | Green | Blue | AI Model */
+.control-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.ctrl-btn {
+  border: none;
+  padding: 18px 26px;
+  font-size: 26px;
+  font-weight: 700;
+  cursor: pointer;
+  min-width: 145px;
+  transition: transform 0.1s ease, filter 0.2s ease;
+}
+
+.ctrl-btn:hover {
+  filter: brightness(0.96);
+}
+
+.ctrl-btn:active {
+  transform: scale(0.98);
+}
+
+.btn-red {
+  background-color: #f4cccc;
+  color: #111;
+}
+
+.btn-green {
+  background-color: #e2efda;
+  color: #111;
+}
+
+.btn-blue {
+  background-color: #d9e1f2;
+  color: #111;
+}
+
+.btn-ai {
+  background-color: #404040;
+  color: #ffffff;
+  font-size: 18px;
+  line-height: 1.25;
+  min-width: 105px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.ctrl-btn.selected {
+  outline: 3px solid #222;
+  outline-offset: -3px;
+}
+
+/* صندوق الحالة والبيانات */
+.section-panel {
+  display: none;
+  margin-top: 24px;
+}
+
+.section-panel.active {
+  display: block;
+}
+
+.status-box {
+  margin-top: 28px;
+  padding: 14px 18px;
+  background-color: #f8f9fa;
+  border-left: 4px solid #404040;
+  font-size: 15px;
+}
+
+.data-placeholder {
+  padding: 24px;
+  border: 1px dashed #999;
+  background-color: #fafafa;
+  text-align: center;
+  color: #444;
+  line-height: 1.7;
+}
